@@ -1,4 +1,4 @@
-Let's start by describing the overall hierarchy of the Kaldi project (which you will need to download or clone/fork to use this project).
+Let's start by describing the overall hierarchy of the Kaldi project (which you will need to [download or clone/fork](http://kaldi-asr.org/doc/install.html) to use this project).
 
 ```
 Kaldi\
