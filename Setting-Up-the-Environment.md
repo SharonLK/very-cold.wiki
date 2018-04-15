@@ -1,5 +1,3 @@
-# Setting Up the Environment
-
 Let's start by describing the overall hierarchy of the Kaldi project.
 
 ```
