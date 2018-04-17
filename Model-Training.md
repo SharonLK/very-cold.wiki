@@ -6,7 +6,7 @@ MFCC delta + delta delta - extract MFCC feature vector (length 13) concatante wi
 
 LDA - Linear transformation which maximazes class separability
 
-MLLT - maximaze likelihood transform
+MLLT - maximize likelihood transform
 
 BMMI - 
 
